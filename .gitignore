@@ -1,0 +1,27 @@
+# Expo / React Native
+node_modules/
+.expo/
+dist/
+web-build/
+android/.gradle/
+android/app/build/
+ios/Pods/
+ios/build/
+*.keystore
+*.jks
+*.p8
+*.p12
+*.mobileprovision
+
+# Environment and credentials
+.env*
+!.env.example
+google-services.json
+GoogleService-Info.plist
+*.secret
+
+# Tool output
+coverage/
+*.log
+.DS_Store
+Thumbs.db

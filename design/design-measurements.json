@@ -1,0 +1,128 @@
+﻿{
+    "source":  "design/baxi-design.png",
+    "image":  {
+                  "widthPx":  2173,
+                  "heightPx":  1130,
+                  "format":  "PNG"
+              },
+    "method":  "2 px grid per named flat region, quantized to 8 RGB steps; dominant bucket reported. Geometry includes dark-ink and accent-mask bounds in source pixels. Source artwork originated as JPEG, so colors retain compression variance.",
+    "regions":  [
+                    {
+                        "name":  "appBackground",
+                        "boundsPx":  [
+                                         18,
+                                         112,
+                                         350,
+                                         62
+                                     ],
+                        "dominantSampledHex":  "#F8F8F0",
+                        "sampledPixels":  5425
+                    },
+                    {
+                        "name":  "darkCard",
+                        "boundsPx":  [
+                                         24,
+                                         472,
+                                         344,
+                                         185
+                                     ],
+                        "dominantSampledHex":  "#183028",
+                        "sampledPixels":  15910
+                    },
+                    {
+                        "name":  "limeButton",
+                        "boundsPx":  [
+                                         40,
+                                         606,
+                                         310,
+                                         34
+                                     ],
+                        "dominantSampledHex":  "#D8F868",
+                        "sampledPixels":  2635
+                    },
+                    {
+                        "name":  "mutedSurface",
+                        "boundsPx":  [
+                                         24,
+                                         675,
+                                         340,
+                                         52
+                                     ],
+                        "dominantSampledHex":  "#F0F0E0",
+                        "sampledPixels":  4420
+                    },
+                    {
+                        "name":  "whiteSurface",
+                        "boundsPx":  [
+                                         460,
+                                         540,
+                                         360,
+                                         68
+                                     ],
+                        "dominantSampledHex":  "#FFFFFF",
+                        "sampledPixels":  6120
+                    },
+                    {
+                        "name":  "userLocationDot",
+                        "boundsPx":  [
+                                         236,
+                                         407,
+                                         10,
+                                         12
+                                     ],
+                        "dominantSampledHex":  "#5078E8",
+                        "sampledPixels":  30
+                    },
+                    {
+                        "name":  "mapPark",
+                        "boundsPx":  [
+                                         205,
+                                         194,
+                                         55,
+                                         60
+                                     ],
+                        "dominantSampledHex":  "#D8E0D0",
+                        "sampledPixels":  825
+                    }
+                ],
+    "textSecondarySample":  {
+                                "probePx":  [
+                                                20,
+                                                156,
+                                                240,
+                                                18
+                                            ],
+                                "acceptedRgbRange":  [
+                                                         70,
+                                                         185
+                                                     ],
+                                "dominantSampledHex":  "#909890",
+                                "sampledPixels":  48
+                            },
+    "geometry":  {
+                     "darkHeadingInkBoundsPx":  [
+                                                    22,
+                                                    125,
+                                                    340,
+                                                    25
+                                                ],
+                     "darkHeadingInkHeightPx":  25,
+                     "darkHeadingInkProbePx":  [
+                                                   18,
+                                                   120,
+                                                   355,
+                                                   42
+                                               ],
+                     "homeLimeButtonBoundsPx":  [
+                                                    38,
+                                                    602,
+                                                    317,
+                                                    40
+                                                ],
+                     "homeLimeButtonTopRowInsetPx":  10,
+                     "homeLimeButtonRowsWithAtLeast41AccentPixels":  40,
+                     "homeLimeButtonMaxAccentPixelsPerRow":  317,
+                     "homeLimeButtonTopRowAccentPixels":  297,
+                     "geometryNote":  "Color-mask bounds are raster evidence. Rounded-corner radius and typographic em size cannot be recovered exactly from an anti-aliased JPEG; report ink bounds and pixel spans, not a claimed font size or radius."
+                 }
+}

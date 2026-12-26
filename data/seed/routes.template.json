@@ -1,0 +1,42 @@
+{
+  "routes": [
+    {
+      "id": "",
+      "name": "",
+      "displayTitle": "",
+      "status": "preview | planned | live",
+      "directions": [
+        {
+          "id": "",
+          "originStopId": "",
+          "destinationStopId": "",
+          "orderedStopIds": [],
+          "polyline": ""
+        }
+      ],
+      "stops": [
+        {
+          "id": "",
+          "name": "",
+          "latitude": null,
+          "longitude": null,
+          "boardingNotes": ""
+        }
+      ],
+      "vehicles": [
+        {
+          "busNumber": "",
+          "assignedRouteId": "",
+          "operatorAccountId": ""
+        }
+      ],
+      "serviceSchedule": {
+        "serviceDays": [],
+        "timetable": []
+      },
+      "source": "owner-confirmed route data",
+      "confirmedBy": "",
+      "confirmedAt": ""
+    }
+  ]
+}
