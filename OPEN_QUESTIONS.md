@@ -13,11 +13,12 @@ These interpretations were specified by the owner and are treated as assumptions
 | OQ-07 | Pickup details “Arrival alert preview” is a trip-level alert setting. Profile “Arrival Notifications” is the global default. They remain distinct settings pending review of the reminder interaction. | Pickup details, Profile |
 | OQ-08 | Sign-out trigger location is not shown; propose it as a Profile design gap. The confirmation modal follows the supplied design. | Profile, modal |
 | OQ-09 | The owner corrected the design's Screen 4 tab labels: the app tabs are Home, Routes, Updates, Profile. | Tab bar |
+| OQ-10 | Reminder lead options are 5, 10, or 15 minutes before arrival, with 10 as the default. Interpret the provided “The bus is x mins away” and “Your bus has arrived” examples as arrival alert notification copy; confirm whether “updates” here means arrival alerts or the Updates feed. | Profile, Pickup details, notifications |
+| OQ-11 | Firebase project `baxi-bdb8e` was supplied without identifying it as dev or prod. Do not assign the environment until confirmed. | Firebase configuration |
 
 ## Unresolved
 
 - Which exact font file/family was used cannot be identified from the raster alone. The design image is the visual reference; a typeface should not be guessed.
-- The export's device-pixel ratio and original layout metadata are unavailable. The script records source-pixel ink and shape-mask bounds, but logical text sizes, spacing tokens and exact corner radii cannot be inferred without inventing a scale or geometry. Provide the source design file or confirm use of the recorded raster measurements as reference-only values.
 - The export's device-pixel ratio and original layout metadata are unavailable. The script records source-pixel ink and shape-mask bounds, but logical text sizes, spacing tokens and exact corner radii cannot be inferred without inventing a scale or geometry. Provide the source design file or confirm use of the recorded raster measurements as reference-only values.
 - The intended behavior when a user changes the global notification default while an existing trip alert is enabled needs product confirmation or a reviewed design-gap proposal.
 - System status-bar and navigation-bar colors are part of the supplied screenshot but OS rendering varies by device; exact runtime treatment is not inferable from one raster.

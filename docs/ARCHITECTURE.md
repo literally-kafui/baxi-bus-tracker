@@ -37,6 +37,7 @@ IDs, coordinates, route geometry, schedules and operators remain blank until own
 ## Security model
 
 - Firebase Authentication establishes identity; server-controlled custom claims/document fields gate `student`, `operator`, and `admin` roles. Never trust a client-selected role.
+- Student self-sign-up is restricted to verified `@st.ug.edu.gh` addresses; under the owner's rule, a verified UG student email is sufficient for “Active student” and no registrar link is used. Enforce domain and verification state before setting the student-active claim/status.
 - Students read public route and valid update data and their own user/subscription records. They cannot write route configuration, trips, or live locations.
 - Operators can write locations only for an active trip and assigned vehicle/route. A trip start/stop operation should validate assignment and role in a callable/transactional server path.
 - Admins manage routes, schedules, assignments, and updates through privileged paths.
@@ -66,6 +67,7 @@ IDs, coordinates, route geometry, schedules and operators remain blank until own
 - Cloud Functions send update pushes to route subscribers for valid published updates and arrival pushes once per trip/user when the selected lead condition is reached.
 - Honor global and trip-level preferences, registration token refresh, invalid-token cleanup, route subscriptions, validity windows and permission status.
 - Arrival push opens Pickup details with route and pickup IDs. Update push opens Updates with the appropriate filter.
+- The owner supplied arrival reminder choices of 5, 10, and 15 minutes before arrival, default 10, with message patterns `The bus is x mins away` and `Your bus has arrived`. Apply these to arrival alerts pending OQ-10 clarification about the word “updates”.
 - Local walk reminder schedules only after user confirmation and a usable location/ETA calculation; cancel or revise it when pickup, trip, permissions, or ETA state changes.
 - Notification titles/bodies and lead settings remain blocked by Design Gaps approval.
 
