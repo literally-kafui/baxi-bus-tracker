@@ -67,7 +67,7 @@ IDs, coordinates, route geometry, schedules and operators remain blank until own
 - Cloud Functions send update pushes to route subscribers for valid published updates and arrival pushes once per trip/user when the selected lead condition is reached.
 - Honor global and trip-level preferences, registration token refresh, invalid-token cleanup, route subscriptions, validity windows and permission status.
 - Arrival push opens Pickup details with route and pickup IDs. Update push opens Updates with the appropriate filter.
-- The owner supplied arrival reminder choices of 5, 10, and 15 minutes before arrival, default 10, with message patterns `The bus is x mins away` and `Your bus has arrived`. Apply these to arrival alerts pending OQ-10 clarification about the word “updates”.
+- The owner confirmed arrival reminder choices of 5, 10, and 15 minutes before arrival, default 10, with message patterns `The bus is x mins away` and `Your bus has arrived`. Apply these to arrival alerts.
 - Local walk reminder schedules only after user confirmation and a usable location/ETA calculation; cancel or revise it when pickup, trip, permissions, or ETA state changes.
 - Notification titles/bodies and lead settings remain blocked by Design Gaps approval.
 
