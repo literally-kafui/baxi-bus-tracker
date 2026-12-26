@@ -33,6 +33,21 @@ The fixed black frame/background surrounding the phone screens and modal is not 
 
 Use a consistent thin outlined icon family matching the source: bell (all headers and notification setting), home, route/network nodes, person, back chevron, overflow ellipsis, search, right chevron, alert triangle, location pin, bus, information circle, profile/person, university/building, bookmark, clock, check, and edit pencil. Avoid filled icons except the blue location dot and explicitly filled status/selection shapes. Exact icon glyphs are not identifiable from the screenshot; confirm library and stroke weight during Stage 2 visual review.
 
+The design folder also contains 88 × 47 px tab-state PNG assets. Use their artwork as supplied, while mapping legacy filenames to the owner-approved tab names:
+
+| Asset | Intended state |
+| --- | --- |
+| `Track tab.png` | Home inactive |
+| `Track tab (1).png` | Home active |
+| `Routes tab.png` | Routes inactive |
+| `Routes tab (1).png` | Routes active |
+| `Updates tab.png` | Updates inactive |
+| `Updates tab (1).png` | Updates active |
+| `Account tab.png` | Profile inactive |
+| `Profile tab.png` | Profile active |
+
+The labels and icons in these assets were visually inspected. Filename labels `Track` and `Account` do not change the approved tab labels Home and Profile.
+
 ## Screen and visible-copy inventory
 
 All strings below preserve the visible design text and punctuation. Owner-approved tab correction applies: Home, Routes, Updates, Profile.
